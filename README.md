@@ -16,15 +16,19 @@ LeetCode: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
 - screenshots/ - test screenshots
 
 ## Compile and run
+```
 gcc -std=c99 -Wall -Wextra original.c -o original
 gcc -std=c99 -Wall -Wextra optimized_time.c -o optimized_time
 gcc -std=c99 -Wall -Wextra optimized_space.c -o optimized_space
+```
 
 ## Tests
+```
 Test 1 {7,1,5,3,6,4} -> 5
 Test 2 {7,6,4,3,1}   -> 0
 Test 3 {5}           -> 0
 Test 4 {2,4,1}       -> 2
+```
 
 ## Note
 Windows App Control blocked my locally compiled .exe files, so the
